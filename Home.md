@@ -1,1 +1,5 @@
-Welcome to the seattle-301d52 wiki!
+# CLASS 301 READING ASSIGNMENT WIKI
+
+## Table of Content:
+- [Read 01: SMACSS and Responsive Web Design](https://github.com/huangrkul/seattle-301d52/wiki/Read-01:-SMACSS-and-Responsive-Web-Design)
+- [Read 02: jQuery, Events, and The DOM](https://github.com/huangrkul/seattle-301d52/wiki/Read-02:-jQuery,-Events,-and-The-DOM)
