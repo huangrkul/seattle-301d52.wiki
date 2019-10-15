@@ -1,6 +1,6 @@
-#jQuery, Events, and The DOM
+# jQuery, Events, and The DOM
 
-##jQuery
+## jQuery
 - jQuery streamlines a lot of the repetitive code you have to write.  One most common usage is the $() CSS-styled selector that replaces document.getElementById().
 - It also comes with a myriad of useful methods that essentially compress entire code block into several lines.  Some notable ones are: looping through elements, event handling, animation, and ajax requests.
 - jQuery is also versatile in cross-browser compatibility.  It has a built-in feature detection that optimizes the way it runs the methods depending on your browser.
