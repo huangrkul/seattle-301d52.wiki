@@ -5,3 +5,4 @@
 1. [Read 02: jQuery, Events, and The DOM](https://github.com/huangrkul/seattle-301d52/wiki/Read-02:-jQuery,-Events,-and-The-DOM)
 1. [Read 03: Flexbox and Templating](https://github.com/huangrkul/seattle-301d52/wiki/Read-03:-Flexbox-and-Templating)
 1. [Read 04: Responsive Web Design and Regular Expressions](https://github.com/huangrkul/seattle-301d52/wiki/Read-04:-Responsive-Web-Design-and-Regular-Expressions)
+1. [Read 05: Heroku Deployment](https://github.com/huangrkul/seattle-301d52/wiki/Read-05:-Heroku-Deployment)
