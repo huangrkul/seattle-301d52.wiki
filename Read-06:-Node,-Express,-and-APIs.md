@@ -1,0 +1,5 @@
+# Node, Express, and APIs
+- Node.js is built on Google Chrome's V8 JavaScript Engine. The V8 engine is the open-source JavaScript engine that runs in the Chrome, Opera and Vivaldi browsers. It was designed with performance in mind and is responsible for compiling JavaScript directly to native machine code that your computer can execute.
+- However, that doesn't mean node programs are executed in browsers. Rather, Node.js is a program we can use to execute JavaScript on our computers. In other words, it’s a **JavaScript runtime**.
+- NVM is a version manager that keeps track of your node versions and it is highly recommended since it negates potential permission issues which would otherwise see you installing packages with admin permissions.
+- NPM is the package manager that comes with Node.js.  In addition to being the package manager for JavaScript, npm is also the world’s largest software registry. There are over 600,000 packages of JavaScript code available to download, with approximately three billion downloads per week. Let’s take a quick look at how we would use npm to install a package.
