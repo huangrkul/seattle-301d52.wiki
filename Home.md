@@ -9,3 +9,4 @@
 1. [Read 06: Node, Express, and APIs](https://github.com/huangrkul/seattle-301d52/wiki/Read-06:-Node,-Express,-and-APIs)
 1. [Read 07: APIs continued](https://github.com/huangrkul/seattle-301d52/wiki/Read-07:-APIs-continued)
 1. [Read 08: SQL](https://github.com/huangrkul/seattle-301d52/wiki/Read-08:-SQL)
+1. [Read 09: Cache Invalidation](https://github.com/huangrkul/seattle-301d52/wiki/Read-09:-Cache-Invalidation)
