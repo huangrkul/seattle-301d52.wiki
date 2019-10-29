@@ -8,7 +8,12 @@
 - If Else = <% if() { %> close with <% } else { $>  <% } %> This will also run through an array.
 - express-ejs-layouts handle layouts on your front end.  It is a node package that you need to download and require.
 - with layouts, use <%- body %> for the wrapper file that would appear in all ejs files.  Which works a lot like partials.
-- partial on the other hand, is native to ejs and does not require additional installation.
+
+# EJS Partial
+- partial, unlike layout, is native to ejs and does not require additional installation.
 - partial works similar like layouts where you can include a ejs file into another ejs file.  <%- include('path') %>
+- The <%-%> tags allow unescaped content onto the page.  Meaning HTML tags will be read as actual tags.
+- Common use case is header, navbar, and footer.  Essentially any body of code that is going to be re-used in multiple pages.
+
 
 
