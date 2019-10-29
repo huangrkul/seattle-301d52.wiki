@@ -11,4 +11,4 @@
 1. [Read 08: SQL](https://github.com/huangrkul/seattle-301d52/wiki/Read-08:-SQL)
 1. [Read 09: Cache Invalidation](https://github.com/huangrkul/seattle-301d52/wiki/Read-09:-Cache-Invalidation)
 1. [Read 10: The Call Stack and Debugging](https://github.com/huangrkul/seattle-301d52/wiki/Read-10:-The-Call-Stack-and-Debugging)
-1. [Read 11: EJS](https://github.com/huangrkul/seattle-301d52/wiki/Read-10:-EJS)
+1. [Read 11-12: EJS & EJS Partials](https://github.com/huangrkul/seattle-301d52/wiki/Read-11-12:-EJS-&-EJS-Partials)
