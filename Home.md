@@ -13,3 +13,4 @@
 1. [Read 10: The Call Stack and Debugging](https://github.com/huangrkul/seattle-301d52/wiki/Read-10:-The-Call-Stack-and-Debugging)
 1. [Read 11-12: EJS & EJS Partials](https://github.com/huangrkul/seattle-301d52/wiki/Read-11-12:-EJS-&-EJS-Partials)
 1. [Read 13: Update/Delete](https://github.com/huangrkul/seattle-301d52/wiki/Read-13:-Update-Delete)
+1. [Read 14: DB Normalization](https://github.com/huangrkul/seattle-301d52/wiki/Read-14:-DB-Normalization)
